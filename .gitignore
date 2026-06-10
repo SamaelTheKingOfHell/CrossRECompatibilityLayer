@@ -1,0 +1,9 @@
+# REFramework logs
+re2_framework_log.txt
+reframework_crash.dmp
+
+# Generated config
+reframework/data/CrossRECompatibilityLayer.json
+
+# Lua compiled bytecode
+*.luac
